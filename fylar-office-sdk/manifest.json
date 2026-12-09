@@ -1,0 +1,70 @@
+{
+  "name": "@fylar/office-sdk",
+  "version": "1.2.0",
+  "generatedAt": "2026-11-11T09:33:30.353Z",
+  "buildTimestamp": 1794389610292,
+  "format": "esm",
+  "root": "./",
+  "entries": {
+    "ui": "./UI.js",
+    "preload": "./preload.js",
+    "style": "./style.css",
+    "core": "./office.core.js",
+    "locale": "./office.locale.js",
+    "browser": "./UI.js"
+  },
+  "runtime": {
+    "compatGlobals": "./compat-globals.js",
+    "worker": "./worker/index.js",
+    "localeBundle": "./locale-assets/locale.js",
+    "localeAssets": "./locale-assets/deploy/i18n",
+    "documentSamples": "./locale-assets/deploy/sample",
+    "vendor": "./vendor",
+    "wasmFiles": [
+      "./worker/wa-sqlite-async.wasm",
+      "./worker/wasm/bootloader.wasm",
+      "./worker/wasm/canvaskit.wasm",
+      "./worker/wasm/cfb2ooxml.wasm",
+      "./worker/wasm/emfjs.wasm",
+      "./worker/wasm/fxoffice_wasm.wasm",
+      "./worker/wasm/omath.wasm",
+      "./worker/wasm/ooxmlcrypt.wasm",
+      "./worker/wasm/vml2dml.wasm",
+      "./worker/wasm/wa-sqlite-async.wasm",
+      "./worker/wasm/wordart_generate.wasm"
+    ]
+  },
+  "internalChunks": {
+    "apiBase": "./ApiBase.js",
+    "uiRuntime": "./UI.runtime.js",
+    "docx": "./mountDocxApp.js",
+    "xlsx": "./mountXlsxApp.js",
+    "pptx": "./mountPptxApp.js",
+    "dropdownPopoverList": "./DropdownPopoverList.js"
+  },
+  "runtimeFiles": [
+    "./ApiBase.js",
+    "./DropdownPopoverList.js",
+    "./UI.js",
+    "./UI.runtime.js",
+    "./compat-globals.js",
+    "./index_browser.js",
+    "./licenseDefault.js",
+    "./manifest.json",
+    "./manifestLoader.js",
+    "./mountDocxApp.js",
+    "./mountPptxApp.js",
+    "./mountXlsxApp.js",
+    "./office.core.js",
+    "./office.locale.js",
+    "./preload.js",
+    "./service-worker.js",
+    "./style.css"
+  ],
+  "runtimeDirectories": [
+    "./assets",
+    "./locale-assets",
+    "./vendor",
+    "./worker"
+  ]
+}
